@@ -5,7 +5,7 @@
 <br>
 <br>
 
-![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1.2-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-qwen3:4b-000000?style=flat-square&logo=ollama&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -115,7 +115,7 @@ flowchart LR
 
 ### Prerequisites
 
-- **Python 3.10+**
+- **Python 3.11+**
 - **[Ollama](https://ollama.com/download)** with the default model pulled:
 
 ```bash
