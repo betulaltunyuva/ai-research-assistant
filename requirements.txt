@@ -50,7 +50,7 @@ uuid_utils==0.17.1
 websockets==16.1.1
 xxhash==4.0.1
 zstandard==0.25.0
-pypdf==6.21.4
+pypdf==7.4.2
 python-docx==1.2.0
 sentence-transformers==6.1.0
 faiss-cpu==1.15.1
